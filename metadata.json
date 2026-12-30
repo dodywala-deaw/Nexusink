@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Ink",
+  "description": "Vibrant, futuristic tattoo studio in Seminyak, Bali. Explore custom artwork, read verified traveler reviews, and book via WhatsApp, Instagram DM, or Facebook DM in English and Indonesian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
