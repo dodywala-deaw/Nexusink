@@ -7,7 +7,7 @@ Vibrant, futuristic, mobile-fast tattoo studio website built with React, Vite, a
 - **Bilingual Interface**: English (`EN`) and Indonesian (`ID`) with automatic browser/localStorage persistence.
 - **Google Reviews Section**: Rating summary and filterable traveler testimonials with direct Google Maps review links.
 - **Instant Customer Support Widget**: Lightweight offline-friendly chat drawer covering pricing, hygiene, walk-ins, and travel aftercare, with one-tap WhatsApp / Instagram / Facebook handoff.
-- **SEO & Speed Optimized**: Complete OpenGraph, Twitter Cards, `hreflang`, `Schema.org` `TattooParlor` + `FAQPage` JSON-LD, lazy-loaded images, `sitemap.xml`, `robots.txt`, and Cloudflare `_redirects`.
+- **SEO & Speed Optimized**: Complete OpenGraph, Twitter Cards, `hreflang`, `Schema.org` `TattooParlor` + `FAQPage` JSON-LD, lazy-loaded images, `sitemap.xml`, and `robots.txt`.
 
 ## Customize Your Studio Info
 Update your real WhatsApp number, Instagram handle, Facebook page ID, and Seminyak address in one file:
